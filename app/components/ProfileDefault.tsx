@@ -2,12 +2,6 @@
 import Image from 'next/image';
 
 export default function ProfileDefault() {
-  // const [nickname, setNickname] = useState(localStorag);
-
-  // useEffect(() => {
-  //   const saved = localStorage.getItem('username');
-  //   if (saved) setNickname(saved);
-  // }, []);
 
   return (
     <div className="h-full flex flex-col">

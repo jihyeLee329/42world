@@ -1,12 +1,26 @@
 'use client'
 
 import Image from "next/image"
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 export default function MainPage() {
-  const username = localStorage.getItem("username");
+  // const [username, setUsername] = useState("");
+  const [username, setUsername] = useState(() => {
+  if (typeof window === "undefined") return "";
+
+  return localStorage.getItem("username") ?? "";
+});
+  // const username = localStorage.getItem("username");
   const [inputText, setInputText] = useState<string>("");
   const [list, setList] = useState<{text: string; date: string}[]>([]);
+
+  // useEffect(() => {
+  //   const value = localStorage.getItem("username");
+
+  //   if (value) {
+  //     setUsername(value);
+  //   }
+  // }, []);
 
   function addList (){
     if(inputText.trim() === "") return;
