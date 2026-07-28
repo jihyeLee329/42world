@@ -30,8 +30,8 @@ export default function MinihompyLayout({children}: {children: React.ReactNode})
                   <span>+:+:+:+:★ⓗⓐⓥⓔ ⓐ ⓝⓘⓒⓔ ⓓⓐⓨ★+:+:+:+:</span>
                   <a
                     className="text-xs text-[#888]"
-                    href="https://jihyelee329.github.io/jsChallenge-cyworld/main"
-                    >https://jihyelee329.github.io/jsChallenge-cyworld/main
+                    href="https://app.notion.com/p/3a936d495af2804a8b00f1079b73f30f?source=copy_link"
+                    >https://app.notion.com/p/3a936d495af2804a8b00f1079b73f30f?source=copy_link
                   </a>
                 </div>
               
