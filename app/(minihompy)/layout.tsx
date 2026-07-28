@@ -14,7 +14,7 @@ export default function MinihompyLayout({children}: {children: React.ReactNode})
       </div>
       <div className="flex-1 flex p-6">
       {/* 왼쪽: 프로필/프로젝트 영역 */}
-        <aside className="relative flex-1 basis-[35%] max-w-[330px] p-6 pr-1 rounded-md bg-[#b4d0db]">
+        <aside className="shrink-0 relative basis-[35%] max-w-[330px] p-6 pr-1 rounded-md bg-[#b4d0db]">
           <div className="rounded-lg border border-dashed border-white border-r-0 p-2 h-full">
             <div className="relative p-5 border border-1 border-[#ddd] rounded-lg bg-[#f8f8f8] shadow-lg h-full">
               <LeftPanel />
