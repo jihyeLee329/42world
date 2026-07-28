@@ -65,16 +65,35 @@ export default function Quadminers() {
           className="w-full h-auto mt-5"
         />
         <a href="https://www.epnc.co.kr/news/articleView.html?idxno=324360" className="text-[#888] text-xs break-all">(출처: https://www.epnc.co.kr/news/articleView.html?idxno=324360)</a>
+        <br/>
+        <div className="mt-5 aspect-video w-full rounded-lg overflow-hidden">
+          <iframe
+            src="https://www.youtube.com/embed/Mys3Vm4OejY"
+            title="YouTube video player"
+            className="w-full h-full"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+          />
+        </div>
       </div>
       <div>
-        <h2 className='text-l font-semibold font-cyworld text-[#15b1cb]'>메인 페이지</h2>
-        <Image
-          src="/images/jins/jins_img_1.png"
-          alt="logo"
+        <h2 className='text-l font-semibold font-cyworld text-[#15b1cb]'>Snort Rule 정제 사내 프로젝트 </h2>
+        <div>
+          <Image
+            src="/images/quadminers/quadminers_img_3.png"
+            alt="img3"
+            width={1200}
+            height={800}
+            className="w-full h-auto"
+          />
+          <Image
+          src="/images/quadminers/quadminers_img_4.png"
+          alt="img4"
           width={1200}
           height={800}
           className="w-full h-auto"
-        />
+          />
+        </div>
       </div>
       </div>
     </div>
