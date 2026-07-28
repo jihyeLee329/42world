@@ -6,7 +6,7 @@ import ProjectList from "./ProjectList";
 
 export default function LeftPanel(){
   const pathname = usePathname();
-  const isProjectsPage = pathname.endsWith('/projects');
+  const isProjectsPage = pathname.startsWith('/projects');
 
   return isProjectsPage ? <ProjectList /> : <ProfileDefault /> 
 }

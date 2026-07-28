@@ -1,3 +1,5 @@
 export default function ProjectsPage() {
-  return ('프로젝트페이지')
+  return (
+    <div className="">프로젝트 페이지 </div>
+  )
 }
