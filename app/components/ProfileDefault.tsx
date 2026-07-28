@@ -1,5 +1,6 @@
 
 import Image from 'next/image';
+import { projects } from "../(minihompy)/projects/data";
 
 export default function ProfileDefault() {
 
@@ -48,30 +49,11 @@ export default function ProfileDefault() {
             name="url"
             className="text-xs text-[#333] p-2 border border-1 border-[#ddd] rounded-md w-full rounded-tl-none bg-white -mt-[2px]"
             // onchange="window.open(value,'_blank')"
-          >
+          > 
             <option value="">★ 프로젝트 바로가기</option>
-            <option
-              value="https://nomadcoders.co/javascript-for-beginners"
-            >
-              바닐라 JS로 크롬 앱 만들기
-            </option>
-            <option value="https://nomadcoders.co/nwitter">
-              트위터 클론코딩
-            </option>
-            <option value="https://nomadcoders.co/react-for-beginners">
-              ReactJS로 영화 웹 서비스 만들기
-            </option>
-            <option
-              value="https://nomadcoders.co/react-hooks-introduction"
-            >
-              실전형 리액트 Hooks 10개
-            </option>
-            <option value="https://nomadcoders.co/nextjs-fundamentals">
-              NextJS 시작하기
-            </option>
-            <option value="https://nomadcoders.co/redux-for-beginners">
-              초보자를 위한 리덕스 101
-            </option>
+            {projects.map(project => (
+              <option key={project.id} value={project.id}>{project.title}</option>
+            ))}
           </select>
         </div>
       </div>

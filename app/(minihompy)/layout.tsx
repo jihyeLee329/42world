@@ -8,7 +8,7 @@ export default function MinihompyLayout({children}: {children: React.ReactNode})
 [background-size:12px_12px] flex flex-col">
       <div className="relative flex justify-between px-4 py-2 items-center bg-gradient-to-b from-[#0054e1] to-[#056afe] shrink-0">
         <p className="text-white !font-cyworld">
-          https://jihyelee329.github.io/jsChallenge-cyworld/
+          이지혜의 포트폴리오 미니홈피 - ⭐️
         </p>
         <span className="flex items-center justify-center w-[30px] h-[30px] border border-1 border-white rounded-[3px] bg-gradient-to-br from-[#cf8568] to-[#cd3421]"><Image src="/images/ico_x.png" alt="close_btn" width={15} height={15} /></span>
       </div>

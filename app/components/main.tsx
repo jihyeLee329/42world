@@ -2,25 +2,18 @@
 
 import Image from "next/image"
 import { useEffect, useState } from "react";
+import { projects } from "../(minihompy)/projects/data";
+import Link from "next/link";
+import MusicPlayer from "./MusicPlayer";
 
 export default function MainPage() {
-  // const [username, setUsername] = useState("");
   const [username, setUsername] = useState(() => {
   if (typeof window === "undefined") return "";
-
-  return localStorage.getItem("username") ?? "";
-});
-  // const username = localStorage.getItem("username");
+    return localStorage.getItem("username") ?? "";
+  });
   const [inputText, setInputText] = useState<string>("");
   const [list, setList] = useState<{text: string; date: string}[]>([]);
 
-  // useEffect(() => {
-  //   const value = localStorage.getItem("username");
-
-  //   if (value) {
-  //     setUsername(value);
-  //   }
-  // }, []);
 
   function addList (){
     if(inputText.trim() === "") return;
@@ -34,45 +27,18 @@ export default function MainPage() {
     <div className="max-h-[calc(90vh-240px)] overflow-y-auto  flex flex-col items-center justify-start py-8 px-6 gap-5">
       <div className="flex w-full gap-5">
         <div className="flex-1">
-          <h3 className="font-cyworld text-[#15b1cb] text-sm border-b-1 border-[#15b1cb]">Update News</h3>
+          <h3 className="font-cyworld text-[#15b1cb] text-sm border-b-1 border-[#15b1cb]">Update Projects</h3>
           <ul className="py-2 text-xs">
-            <li className="location"></li>
-            <li className="now-weather"></li>
-            <li>study JavaScript</li>
-            <li>study React</li>
-            <li>Complete the Nomad JavaScript Challenge</li>
+            {projects.map(project => (
+              <li key={project.id} className="text-xs border-b-1 border-b-[#eee] py-1">
+                <Link href={`/projects/${project.id}`}>🗂️ {project.id}</Link>
+              </li>
+            ))}
           </ul>
         </div>
         <div className="flex-1">
           <h3 className="font-cyworld text-[#15b1cb] text-sm border-b-1 border-[#15b1cb]">BGM</h3>
-          <div id="music" className="music">
-            <div className="music-album-wrap">
-              <audio id="music-box">
-                <source id="musicSource" src="" />
-                Yor browser does not support the audio format.
-              </audio>
-              <div>
-                <img className="music-album" src="" alt="" />
-              </div>
-              <div>
-                <h3 className="music-info DungGeunMo"></h3>
-                <div className="play-time-wrap">
-                  {/* <!-- <span className="play-time start">00:00</span> --> */}
-                  <div className="play-progress-box">
-                    <div className="play-progress-bar"></div>
-                  </div>
-                  {/* <!-- <span className="play-time end">00:00</span> --> */}
-                </div>
-
-                
-                <div className="music-btn">
-                  <button id="btnPause">일시정지</button>
-                  <button id="btnPlay">재생</button>
-                  <button id="btnNext">다음</button>
-                </div>
-              </div>
-            </div>
-          </div>
+          <MusicPlayer />
         </div>
       </div>
       <div className="w-full">

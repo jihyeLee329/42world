@@ -14,6 +14,17 @@
   --font-cyworld: "DungGeunMo", sans-serif;
   --font-gangwon: "GangwonEdu_OTFBoldA", sans-serif;
   --font-lab: "LAB디지털", sans-serif;
+
+  --animate-rotate-album: rotateAlbum 5s linear infinite;
+
+  @keyframes rotateAlbum {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
 }
 
 @media (prefers-color-scheme: dark) {

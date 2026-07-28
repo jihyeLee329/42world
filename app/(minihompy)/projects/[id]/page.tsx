@@ -9,7 +9,7 @@ const pages = {
   quadminers: Quadminers,
   andar: Andar,
   ohora: Ohora,
-  "prancis-parker": FrancisParker,
+  "francis-parker": FrancisParker,
 };
 
 export default async function ProjectPage({params}: {
