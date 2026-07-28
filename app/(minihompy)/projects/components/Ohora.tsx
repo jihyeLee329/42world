@@ -5,7 +5,7 @@ export default function Ohora() {
     <div className="relative text-left">
       <p className="px-3 py-2 text-lg font-cyworld text-[#6e7175] bg-[#edf0f2]">2021.06 ~ 2021.09</p>
       <div className="px-10 pb-10 flex flex-col items-start justify-center bg-white gap-10 pt-10">
-        <div className="inline-block bg-white p-3 pb-10 border border-gray-200 rounded-sm shadow-md">
+        <div className="w-full inline-block bg-white p-3 pb-10 border border-gray-200 rounded-sm shadow-md">
           <Image
             src="/images/ohora/ohora.png"
             alt="logo"
@@ -66,7 +66,7 @@ export default function Ohora() {
           height={800}
           className="w-full h-auto"
           />
-          <div className="flex">
+          <div className="flex justify-center">
           <Image
           src="/images/ohora/ohora_img_3.png"
           alt="img4"

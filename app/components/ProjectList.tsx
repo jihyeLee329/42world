@@ -23,9 +23,9 @@ export default function ProjectList() {
         {projects.map((p) => (
           <li
             key={p.id}
-            className="cursor-pointer rounded-xl bg-[#F5FBF9] p-3 transition hover:bg-[#E8F6F2]"
+            className="cursor-pointer rounded-xl bg-[#F5FBF9] transition hover:bg-[#E8F6F2]"
           >
-            <Link href={`/projects/${p.id}`} className="block">
+            <Link href={`/projects/${p.id}`} className="block p-3">
               <div className="flex items-center justify-between">
                 <span className="text-sm font-bold text-[#4A3B47]">{p.title}</span>
                 <span className="text-[10px] text-[#8FB9AF]">{p.date}</span>

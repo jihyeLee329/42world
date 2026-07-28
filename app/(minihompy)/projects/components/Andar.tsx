@@ -5,7 +5,7 @@ export default function Andar() {
     <div className="relative text-left">
       <p className="px-3 py-2 text-lg font-cyworld text-[#6e7175] bg-[#edf0f2]">2021.03 ~ 2021.09</p>
       <div className="px-10 pb-10 flex flex-col items-start justify-center bg-white gap-10 pt-10">
-        <div className="inline-block bg-white p-3 pb-10 border border-gray-200 rounded-sm shadow-md">
+        <div className="w-full inline-block bg-white p-3 pb-10 border border-gray-200 rounded-sm shadow-md">
           <Image
             src="/images/andar/andar.png"
             alt="logo"
@@ -45,7 +45,7 @@ export default function Andar() {
           height={800}
           className="w-full h-auto"
         />
-        <div className="flex">
+        <div className="flex justify-center">
           <Image
           src="/images/andar/andar_img_4.png"
           alt="img2"
@@ -88,7 +88,7 @@ export default function Andar() {
           height={800}
           className="w-full h-auto"
           />
-          <div className="flex">
+          <div className="flex justify-center">
           <Image
           src="/images/andar/andar_img_2.png"
           alt="img7"

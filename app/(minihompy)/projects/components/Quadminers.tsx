@@ -5,7 +5,7 @@ export default function Quadminers() {
     <div className="relative text-left">
       <p className="px-3 py-2 text-lg font-cyworld text-[#6e7175] bg-[#edf0f2]">2023.06 ~ 2026.06</p>
       <div className="px-10 pb-10 flex flex-col bg-white gap-10 pt-10">
-        <div className="inline-block bg-white p-3 pb-10 border border-gray-200 rounded-sm shadow-md">
+        <div className="w-full inline-block bg-white p-3 pb-10 border border-gray-200 rounded-sm shadow-md">
           <Image
             src="/images/quadminers/quadminers.png"
             alt="logo"
