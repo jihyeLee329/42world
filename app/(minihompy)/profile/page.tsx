@@ -19,6 +19,14 @@ React, JavaScript, TanStack Query를 주로 활용해 B2B 솔루션과 이커머
   email: "dg6086@naver.com"
 };
 
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "프로필",
+  description: "자기소개",
+};
+
+
 export default function ProfilePage() {
   return (
     <main className="bg-[#f5f5f5] p-6">

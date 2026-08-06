@@ -1,6 +1,15 @@
 import Menu from "../components/Menu";
 import LeftPanel from "../components/LeftPanel";
 import Image from "next/image";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: {
+    default: "42월드",
+    template: "%s | 42월드",
+  },
+  description: "싸이월드를 모티브로 한 포트폴리오 페이지입니다.",
+};
 
 export default function MinihompyLayout({children}: {children: React.ReactNode}) {
   return(

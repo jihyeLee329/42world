@@ -12,7 +12,7 @@ const menus = [
   {key: "home", label: "홈", path: "/"}, 
   {key: "profile", label: "프로필", path: "/profile"}, 
   {key: "projects", label: "프로젝트", path: "/projects"}, 
-  {key: "gestbook", label: "방명록", path: "/gestbook"}
+  {key: "guestbook", label: "방명록", path: "/guestbook"}
 ]
 export default function Menu(){
   const pathname = usePathname();
