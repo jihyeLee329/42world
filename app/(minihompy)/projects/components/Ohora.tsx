@@ -37,7 +37,7 @@ export default function Ohora() {
           <li>페이지 최적화를 통해 평균 로딩 속도 약 0.3초 개선</li>
         </ul>
       </div>
-      <div>
+      {/* <div>
         <h2 className='text-l font-semibold font-cyworld text-[#15b1cb]'>디자인 시안 (Figma)</h2>
         <Image
           src="/images/ohora/ohora_img_4.png"
@@ -46,7 +46,7 @@ export default function Ohora() {
           height={800}
           className="w-full h-auto"
         />
-      </div>
+      </div> */}
       <div>
         <h2 className='text-l font-semibold font-cyworld text-[#15b1cb]'>상품 상세 페이지</h2>
           <Image

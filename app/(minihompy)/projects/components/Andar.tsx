@@ -81,13 +81,13 @@ export default function Andar() {
       </div>
       <div>
         <h2 className='text-l font-semibold font-cyworld text-[#15b1cb]'>그 외 페이지</h2>
-          <Image
+          {/* <Image
           src="/images/andar/andar_img_8.png"
           alt="img6"
           width={1200}
           height={800}
           className="w-full h-auto"
-          />
+          /> */}
           <div className="flex justify-center">
           <Image
           src="/images/andar/andar_img_2.png"
